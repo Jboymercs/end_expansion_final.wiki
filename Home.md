@@ -19,4 +19,4 @@ The End (Base Biome)
 * The [Lamented Islands](https://github.com/Jboymercs/end_expansion_final/wiki/The-Lamented-Islands) : The first major dungeon in the mod where the first major boss is located, can be found as a giant floating end city like structure in the sky.
 
 The Ash Wastelands
-* The Ashed Mines : The First and noble step into the biome is by heading underground in search of Lustrian Crystals and the mine shafts where you'll be able to locate better armor, weapons and so on.
+* The [Ashed Mines](https://github.com/Jboymercs/end_expansion_final/wiki/Ashed-Mines) : The First and noble step into the biome is by heading underground in search of Lustrian Crystals and the mine shafts where you'll be able to locate better armor, weapons and so on.
