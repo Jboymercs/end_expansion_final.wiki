@@ -7,3 +7,5 @@ The Guidebook at first will only have the first two pages unlocked, that being t
 
 ![2025-01-03_13 19 11](https://github.com/user-attachments/assets/e0f5c09e-d360-467b-8ec3-083a2156faa0)
 
+
+***
