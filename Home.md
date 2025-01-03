@@ -28,6 +28,16 @@ The Ash Wastelands
 
 ***
 
+## End Expansion's Systems
+
+The mod has many systems at play for bosses, loot, and other mechanics as listed below
+* Enemy Design
+* Boss Scaling
+* Boss Spawning
+* Barrend Arena Keys
+
+***
+
 ## Mod Compatiblity
 
 Current mods that have ties with End Expansion by either changing structure generation or other parts of End Expansion, all of these can be disabled within End Expansions general_config.
