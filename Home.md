@@ -4,3 +4,4 @@ End Expansion is a mod that aims to add a more meaningful end game, with a rpg f
 
 Getting Started
 
+You'll first want to enter the end and via locating the new [Stronghold](https://github.com/Jboymercs/end_expansion_final/wiki/Better-Stronghold) and craft a Guidebook or find the one in the Stronghold.
