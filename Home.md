@@ -20,3 +20,5 @@ The End (Base Biome)
 
 The Ash Wastelands
 * The [Ashed Mines](https://github.com/Jboymercs/end_expansion_final/wiki/Ashed-Mines) : The First and noble step into the biome is by heading underground in search of Lustrian Crystals and the mine shafts where you'll be able to locate better armor, weapons and so on.
+
+* The [Ashed Towers](https://github.com/Jboymercs/end_expansion_final/wiki/Ashed-Towers) : A side dungeon that offers mini-boss chances and helps with general progression through the Ash Wastelands. It also has the highest chance for Avalons Bane from loot tables and another exclusive item.
