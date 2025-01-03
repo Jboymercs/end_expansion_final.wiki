@@ -23,4 +23,4 @@ The Ash Wastelands
 
 * The [Ashed Towers](https://github.com/Jboymercs/end_expansion_final/wiki/Ashed-Towers) : A side dungeon that offers mini-boss chances and helps with general progression through the Ash Wastelands. It also has the highest chance for Avalons Bane from loot tables and another exclusive item.
 
-* The Ashed King's Fortress : This is where the second major boss in the mod is located at. A black fortress flying high in the sky with massive buildings connecting from it.
+* The [Ashed King's Fortress](https://github.com/Jboymercs/end_expansion_final/wiki/Ashed-King's-Fortress) : This is where the second major boss in the mod is located at. A black fortress flying high in the sky with massive buildings connecting from it.
