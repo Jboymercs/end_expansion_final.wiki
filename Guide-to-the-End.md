@@ -20,3 +20,10 @@ Tips:
 * Unlocking locations to the next biome or area can usually be unlocked via the previous area's main resource and main story boss. Ex: Finding Pure Crystals and slaying the Lamentor will unlock the locations for the Ashed King's Fortress, Ashed Towers, and other structures relating to it.
 
 * Slaying mobs from the mod will unlock there pages, if you defeat the mini-boss of that dungeon or area you can unlock the main stories bosses tips and ideas. Ex: Slaying the End Seeker Prime will unlock the Lamentor's entry, allowing pre-strategizing to fighting the the Lamentor.
+
+
+***
+
+## Non Documented Entries
+
+Within End Expansion there are entries that are not documented, these are mostly secrets or side encounters that should be seeked out rather than told via the Guidebook. Example: The End Seeker Prime is nowhere in the Guidebook, and can only be found in the End Vaults by chance of a special room spawning. The End Seeker provides a great bonus to the player if they win the fight, such as unlocking the Lamentor's entry pre-maturely and dropping a unique weapon that can aid in the fight against the Lamentor.
