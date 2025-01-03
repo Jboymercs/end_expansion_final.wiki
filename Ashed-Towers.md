@@ -30,6 +30,11 @@ The towers can easily be found by looking for a giant black silhouette on the su
 
 Throughout the tower, each segment is set to different pieces, usually having puzzles, parkour challenges, and various other traps. Most notable ones that summon Lustrian Spikes from them.
 
+***
+
+
+## Top of The Towers
+
 ![2025-01-03_14 59 12](https://github.com/user-attachments/assets/a584de9b-bd7d-420c-8071-dcce95052748)
 
 At the top of the tower you have a few options for what you may encounter. One being The Barrend Golem who will awaken when the player gets close.
