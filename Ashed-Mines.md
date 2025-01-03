@@ -2,6 +2,24 @@
 
 This structure can only be located underground in the Ash Wastelands, and is a great way to slowly get introduced to the Fell Household along with finding a good amount of resources for the Ash Wastelands.
 
+Mob Spawns by chance throughout the entire dungeon:
+* Fell Knight (75%)
+* Fell Shield (25%)
+
+Notable Loot Items:
+* Lustrian Crystal Chunks
+* Lustrian Crystals
+* Cordium Dagger
+* Avalons Bane
+* Barrend Arena Key (Tier Two)
+* Barrend Arena Key (Tier Three)
+* Infused Crystal
+* Cordium Armor Set Enchanted
+* Cordium Pickaxe Enchanted
+* Parasite Carapace
+* Parasite Flesh
+
+
 ![2025-01-03_14 42 58](https://github.com/user-attachments/assets/ad96baf9-09c9-417b-a13b-3532127b82b6)
 
 The mines can also be quite maze like and have the chance of chests spawning throughout them, the main big bonus of the Ashed Mines is that you'll run into
