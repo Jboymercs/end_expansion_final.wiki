@@ -14,4 +14,4 @@ You'll first want to enter the end and via locating the new [Stronghold](https:/
 The mod will open up its reigns to you, below is the ideal spots to hit in order to completing the mod. It might be noteworthy to do multiple of each dungeons and areas to fully get the best from them.
 
 The End (Base Biome)
-* The End Vaults : Considered the taste tester of the mod, this dungeon can be found via looking for a well like structure on the surface of the end biome or poking out of the side of the islands.
+* The [End Vaults](https://github.com/Jboymercs/end_expansion_final/wiki/End-Vaults) : Considered the taste tester of the mod, this dungeon can be found via looking for a well like structure on the surface of the end biome or poking out of the side of the islands.
