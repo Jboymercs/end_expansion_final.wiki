@@ -19,4 +19,13 @@ Within End Expansion and on a multiplayer server, all bosses, mini-bosses and el
 * Per player Added Boss Attack Damage +18%
 * Player Boss Cap : 4 (This means 5 players until the boss will stop scaling)
 
+***
+
+## Boss Spawning
+
+* Main bosses cannot go outside of there arena and will teleport if dragged too far away from it. This allows the fight to be contained within the arena and the boss to not wander too far away.
+
+* Main Bosses / Mini- Bosses when all players have been slain and have had combat with players will go back to an inactive state. They will basically either respawn there spawner OR spawn the corresponding key block with a chest atop that has the key to summoning the boss again. Again, this only occurs if the boss has had a fight with a player and there are no other detected players within a 60 block range.
+
+
 
