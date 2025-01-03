@@ -9,7 +9,7 @@ With End Expansion installed, you'll find that the stronghold has been replaced 
 
 The stronghold will guarantee spawn a library room (upper left picture) and the portal room (upper right picture), the library will most likely be found on the second floor but there are times where it can spawn on the first, yet it is very unlikely.
 
-Within the library you'll want to locate the Guidebook for the mod if you haven't already crafted one, it'll be found in the center of the library next to a pillar with a chest next to it.
+Within the library you'll want to locate the [Guidebook](https://github.com/Jboymercs/end_expansion_final/wiki/Guide-to-the-End) for the mod if you haven't already crafted one, it'll be found in the center of the library next to a pillar with a chest next to it.
 
 ![2025-01-03_12 57 36](https://github.com/user-attachments/assets/ca2d5868-7348-4354-b5f3-0945dca9917a)
 
