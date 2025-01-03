@@ -27,5 +27,17 @@ Within End Expansion and on a multiplayer server, all bosses, mini-bosses and el
 
 * Main Bosses / Mini- Bosses when all players have been slain and have had combat with players will go back to an inactive state. They will basically either respawn there spawner OR spawn the corresponding key block with a chest atop that has the key to summoning the boss again. Again, this only occurs if the boss has had a fight with a player and there are no other detected players within a 60 block range.
 
+***
+
+## Barrend Arena Keys
+
+These keys can be found throughout all of End Expansion's structures and are used within the Barrend Arena, the arena is not currently implemented into End Expansion but it will with it's next major update. The keys are all tiered 1-5, all being used on the same arena block.
+
+* Each key when used on the block will spawn waves of corresponding mobs at a higher attack damage/health, and begin the arena status. Basically locking the player in the arena until all mobs are defeated.
+* Mini-bosses spawned via the arena block, will also spawn at a higher tier and will also have new attacks to them along with a different loot table to there drops all together.
+
+More will be covered in future on this system of End Expansion and will most likely have its own dedicated page too it.
+
+
 
 
