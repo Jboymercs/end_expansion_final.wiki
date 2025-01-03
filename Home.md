@@ -24,3 +24,18 @@ The Ash Wastelands
 * The [Ashed Towers](https://github.com/Jboymercs/end_expansion_final/wiki/Ashed-Towers) : A side dungeon that offers mini-boss chances and helps with general progression through the Ash Wastelands. It also has the highest chance for Avalons Bane from loot tables and another exclusive item.
 
 * The [Ashed King's Fortress](https://github.com/Jboymercs/end_expansion_final/wiki/Ashed-King's-Fortress) : This is where the second major boss in the mod is located at. A black fortress flying high in the sky with massive buildings connecting from it.
+
+
+***
+
+## Mod Compatiblity
+
+Current mods that have ties with End Expansion by either changing structure generation or other parts of End Expansion, all of these can be disabled within End Expansions general_config.
+
+* (UnOfficial) Bosses of Mass Destruction + Dungeon Additions : When installed, End Expansions stuff will scale to harder for more difficult progression. Changes to everything is list below.
+1. Mob Health + 30%
+2. Mob Attack Damage + 5%
+3. Weapons Attack Damage + 1
+4. Armor Attributes + 1
+
+* Deeper Depths : Candles & Amethysts have a chance to spawn in the Ashed towers, Ashed King's Fortress.
