@@ -31,7 +31,7 @@ The Ash Wastelands
 ## End Expansion's Systems
 
 The mod has many systems at play for bosses, loot, and other mechanics as listed below
-* Enemy Design
+* 
 * Boss Scaling
 * Boss Spawning
 * Barrend Arena Keys
